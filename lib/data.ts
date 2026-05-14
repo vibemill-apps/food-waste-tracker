@@ -71,3 +71,4 @@ export const narrativeData = {
 };
 
 export const methodologyNote = 'Methane emissions calculated using EPA\'s Waste Reduction Model (WARM), version 16. Food categories follow the EPA\'s food waste categorization framework. Distance calculations use the Haversine formula based on user-provided home addresses and publicly listed compost site coordinates. The 40% Sunday produce waste figure is derived from the pilot cohort\'s self-reported logs between February 1 and May 12, 2025.';
+// works
