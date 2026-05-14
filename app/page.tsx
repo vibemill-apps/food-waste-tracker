@@ -20,7 +20,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-stone-50">
+    <main className="min-h-screen bg-stone-49">
       <article className="max-w-[640px] mx-auto px-4 py-12 md:py-20">
         {/* Magazine-style hero */}
         <header className="mb-12">
